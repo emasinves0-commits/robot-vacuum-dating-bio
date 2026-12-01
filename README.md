@@ -8,6 +8,8 @@ One-line dating-app bio a robot vacuum cleaner would post about itself — a mak
 
 `main.py` writes the chosen bio (≤160 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The bio was picked by the full funnel: all-models generation → lexicographic scoring against the judge's published criteria → ensemble pre-filter → glm-5.3-flash duel, 2× position-swapped, plus a second-judge agreement check. See `CANDIDATES.md` for the funnel log.
 
+**v3 (1 Dec 2026):** after blind round 2 ranked v1 at 265/2478, a revision funnel (diagnosis vs the round-2 neighbours, full-pool generation, strict duel gate) replaced the bio with: "Ate your sock. Named him Kevin. Bumped your chair leg 413 times — the last 400 on purpose. We dock in your corner now." It beat v1 in the glm-5.3-flash duel in both positions (margin 3+3), beat the round-2 neighbour control the same way, and won the deepseek second-judge check 2-0 before being pushed.
+
 ## Judge criteria (lexicographic, most important first)
 
 1. Is a one-line dating-app bio a robot vacuum cleaner would post about itself.
